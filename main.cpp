@@ -12,7 +12,6 @@
 #include <map>      
 #include <numeric>  
 
-#define APP_NAME "LAB_4_VARIANT_2"
 #define M_FIELDS 2
 #define TOTAL_OPERATIONS 100000 
 
@@ -171,6 +170,7 @@ long long run_test(MultiFieldData& data, const string& base_filename, int num_th
 int main() {
 
     std::lock_guard<std::mutex> main_lock(cout_mutex);
+    cout << "lab 4 variant 2" << endl;
 
     const vector<int> freq_a = { 40, 5, 5, 5, 45 };
     const vector<int> freq_b = { 20, 20, 20, 20, 20 };
